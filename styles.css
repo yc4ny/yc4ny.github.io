@@ -64,6 +64,11 @@ h2 {
   font-size: 1.05rem;
 }
 
+/* Venue line: light italic reads smaller than upright text, so bump it */
+.paper-entry em {
+  font-size: 1.1rem;
+}
+
 .name {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 2.333rem;
