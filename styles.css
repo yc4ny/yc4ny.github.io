@@ -1,51 +1,187 @@
 @charset "UTF-8";
 
-body, td, th {
-    font-family: "Open Sans", sans-serif;
-    font-size: 16px;
-    font-weight: 300;
-    line-height: 1.5;
-    color: #000;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-}
-
-.Name {
-    font-size: 36px;
-    font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -0.5px;
-}
-
-h2 {
-    font-size: 22px;
-    font-weight: 600;
-    margin-top: 1.4em;
-    margin-bottom: 0.5em;
-    padding-bottom: 0.2em;
-    border-bottom: 1.2px solid #aaa;
-}
-
-b, strong {
-    font-weight: 550;
-}
-
-p, ul {
-    font-weight: 300;
-    margin-bottom: 1em;
-}
-
-li {
-    margin-bottom: 0.7em;
-}
-
-li p {
-    margin: 0;
-    line-height: 1.5;
+/* Design adapted from https://arjunrs1.github.io/
+ *
+ * Every size below is in rem, so the whole page scales from this one value.
+ * It follows the window width and is capped, which keeps the original
+ * proportions (text : column width = 1 : 50) without the page looking
+ * oversized on a desktop monitor. Raise or lower the 20px cap to resize
+ * the entire site. */
+html {
+  font-size: clamp(16px, 1.4vw, 20px);
 }
 
 a {
-    color: #000;
-    font-weight: 300;
-    text-decoration: underline;
+  color: #1772d0;
+  text-decoration: none;
+}
+
+a:focus,
+a:hover {
+  color: #f09228;
+  text-decoration: none;
+}
+
+td,
+th,
+tr,
+p {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+}
+
+a {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: 300;
+}
+
+strong {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+h2 {
+  margin: 0;
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.papertitle {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.name {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 2.333rem;
+}
+
+/* Page column */
+.page {
+  width: 100%;
+  max-width: 50rem;
+  border: 0px;
+  border-spacing: 0px;
+  border-collapse: separate;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.one {
+  width: 10.833rem;
+  height: auto;
+  position: relative;
+}
+
+.one img,
+.one video {
+  width: 100%;
+  height: auto;
+  display: block; /* Removes bottom space/gap under the image */
+}
+
+span.highlight {
+  background-color: rgb(252, 252, 247);
+}
+
+.paper-entry {
+  margin-bottom: 0.833rem;
+  display: flex;
+  align-items: top;
+}
+
+body {
+  line-height: 1.6;
+  background-color: rgb(252, 252, 247);
+  font-family: 'Lato';
+  font-size: 1rem;
+  font-weight: 300;
+}
+
+em {
+  font-style: italic;
+  font-weight: normal;
+}
+
+sup {
+  font-size: 0.6em;
+  line-height: 0;
+}
+
+.red {
+  color: red;
+}
+
+.oral-highlight {
+  background-color: #fff4c4;
+}
+
+/* GitHub star badge next to a "code" link */
+.star-badge img {
+  height: 1.1rem;
+  vertical-align: middle;
+  margin-left: 4px;
+}
+
+.footer {
+  margin: 2rem 0 1rem 0;
+  text-align: center;
+  font-size: 0.75rem;
+  color: #999;
+}
+
+.footer a {
+  font-size: inherit;
+  color: #999;
+  text-decoration: underline;
+}
+
+/* Phones: stack the header and each paper entry */
+@media (max-width: 700px) {
+  html {
+    font-size: 17px;
+  }
+
+  .papertitle {
+    font-size: 1.15rem;
+  }
+
+  .name {
+    font-size: 2.2rem;
+  }
+
+  .intro {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .intro > td {
+    width: auto !important;
+    max-width: none !important;
+  }
+
+  .intro img {
+    width: 200px !important;
+    margin: 16px auto 0 auto;
+    display: block;
+  }
+
+  .paper-entry {
+    flex-direction: column;
+  }
+
+  .paper-entry > td {
+    width: auto !important;
+  }
+
+  .one {
+    width: 100%;
+    max-width: 360px;
+  }
 }
