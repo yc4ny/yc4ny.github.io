@@ -52,8 +52,16 @@ h2 {
 
 .papertitle {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 1.25rem;
+  font-size: 1.15rem;
   font-weight: 700;
+}
+
+/* Authors, venue and links under a paper title: slightly larger than body
+   text so they sit closer to the title size */
+.paper-entry td,
+.paper-entry a,
+.paper-entry strong {
+  font-size: 1.05rem;
 }
 
 .name {
@@ -145,10 +153,6 @@ sup {
 @media (max-width: 700px) {
   html {
     font-size: 17px;
-  }
-
-  .papertitle {
-    font-size: 1.15rem;
   }
 
   .name {
