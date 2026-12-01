@@ -69,6 +69,16 @@ h2 {
   font-size: 1.1rem;
 }
 
+/* Work Experience and Teaching rows: a touch larger than body text */
+#experience td,
+#experience a,
+#experience strong,
+#teaching td,
+#teaching a,
+#teaching strong {
+  font-size: 1.05rem;
+}
+
 .name {
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 2.333rem;
