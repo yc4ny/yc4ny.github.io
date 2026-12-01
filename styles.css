@@ -3,12 +3,12 @@
 /* Design adapted from https://arjunrs1.github.io/
  *
  * Every size below is in rem, so the whole page scales from this one value.
- * It follows the window width and is capped, which keeps the original
- * proportions (text : column width = 1 : 50) without the page looking
- * oversized on a desktop monitor. Raise or lower the 20px cap to resize
- * the entire site. */
+ * It keeps the original proportions (text : column width = 1 : 50) but stays
+ * nearly constant across window sizes: 16px in a half-screen window, 17px in
+ * a full-screen one. Raise or lower the 17px cap to resize the entire site
+ * at full screen. */
 html {
-  font-size: clamp(16px, 1.4vw, 20px);
+  font-size: clamp(16px, 0.9vw, 17px);
 }
 
 a {
